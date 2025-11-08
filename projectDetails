@@ -1,0 +1,21 @@
+<!-- Backend Side
+============= -->
+
+Step: 1 -> Create server and install all the required packages
+
+Step: 2 -> Connect MongoDB Atlas with the project
+
+Step: 3 -> Now Create Schemas (User, Job, Company, Application(When user Apply))
+
+Step: 4 -> Create Controllers User Controller (register, login, logout, update)
+
+Step: 5 -> Create Controllers Comapany Controller (companyRegister, getCompany, getCompanyById, companyUpdate)
+
+Step: 6 -> Create Controllers Job Controller (jobRegister, getAllJobs, getJobById, getAdminJob)
+
+Step: 7 -> Create Controllers Application Controller (applyJob, getAppliedJob, getApplicant, updateStatus)
+
+Step: 8 -> 
+
+<!-- Frontend Side  -->
+
